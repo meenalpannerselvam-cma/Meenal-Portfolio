@@ -71,8 +71,7 @@ export const PORTFOLIO_DATA = {
     location: "Chennai, Tamil Nadu, India",
     email: "meenalpannerselvam@gmail.com",
     photoUrl: `${import.meta.env.BASE_URL}assets/meenal-photo.jpg`,
-    // TODO: Replace with your actual LinkedIn profile URL once available
-    linkedinUrl: "https://www.linkedin.com/in/TODO-meenal",
+    linkedinUrl: "https://www.linkedin.com/in/meenalpanneerselvam-cma/",
     resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
     statusBadge: "Open to opportunities",
     contactIntro: "Hiring for a cost accounting, financial analysis or audit role, or want to talk about a project? I'd love to hear from you, and I'll get back to you as soon as I can.",
